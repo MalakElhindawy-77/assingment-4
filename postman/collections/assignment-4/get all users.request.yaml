@@ -1,0 +1,11 @@
+$kind: http-request
+name: get all users
+description: ""
+url: http://localhost:3000/user
+method: GET
+settings:
+  strictSSL: false
+  followRedirects: true
+  disableCookies: false
+  maxResponseSize: 52428800
+order: 4400876555958735

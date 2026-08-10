@@ -1,0 +1,13 @@
+$kind: http-request
+name: filter by minAge
+description: ""
+url: http://localhost:3000/user/filter?minAge=25
+method: GET
+queryParams:
+  minAge: "25"
+settings:
+  strictSSL: false
+  followRedirects: true
+  disableCookies: false
+  maxResponseSize: 52428800
+order: 2194893976907644

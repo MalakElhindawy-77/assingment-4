@@ -1,0 +1,14 @@
+$kind: http-request
+name: delete by id
+description: ""
+url: http://localhost:3000/user
+method: DELETE
+body:
+  type: json
+  content: "{\r\n    \"id\":3\r\n}"
+settings:
+  strictSSL: false
+  followRedirects: true
+  disableCookies: false
+  maxResponseSize: 52428800
+order: 4492690576732399

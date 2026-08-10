@@ -1,0 +1,16 @@
+$kind: http-request
+name: get user by name
+description: ""
+url: http://localhost:3000/user/getByName?name=hala
+method: GET
+queryParams:
+  - key: name
+    value: hala
+    disabled: false
+    description: ""
+settings:
+  strictSSL: false
+  followRedirects: true
+  disableCookies: false
+  maxResponseSize: 52428800
+order: 4486504785398188

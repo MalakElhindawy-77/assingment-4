@@ -1,0 +1,15 @@
+$kind: http-request
+name: patch using id param
+description: ""
+url: http://localhost:3000/user/2
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"age\":3,\r
+
+    \    \"name\":\"ss\"\r
+
+    }"
+order: 4496765293568361

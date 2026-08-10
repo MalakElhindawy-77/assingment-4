@@ -1,0 +1,6 @@
+$kind: http-request
+name: get user by id
+description: ""
+url: http://localhost:3000/user/1
+method: GET
+order: 1785582326155
